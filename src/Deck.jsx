@@ -90,13 +90,13 @@ const Deck = () => {
                     {/* TEST AREA <button onClick={showDeck} alt="testing">
                          Show the Deck
                     </button> */}
-                    <button onClick={drawACard} disabled={noCardsLeft}>
+                    <button onClick={drawACard} disabled={noCardsLeft} id="draw-a-card-button">
                          Draw A Card
                     </button>
-                    <button onClick={() => setShuffleClicked(true)} disabled={shufflingInProgress}>
+                    <button onClick={() => setShuffleClicked(true)} disabled={shufflingInProgress} id="reshuffle-button">
                          Reshuffle All Cards
                     </button>
-                    <button onClick={!timedDrawHappening || noCardsLeft ? startTimedDraw : stopTimedDraw} disabled={noCardsLeft}>
+                    <button onClick={!timedDrawHappening || noCardsLeft ? startTimedDraw : stopTimedDraw} disabled={noCardsLeft} id="timed-draw-button">
                          {!timedDrawHappening || noCardsLeft ? "Start Timed Draw" : "Stop Timed Draw"}
                     </button>
                </div>
